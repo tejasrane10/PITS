@@ -1,0 +1,19 @@
+.suggestion-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.suggestion-buttons button {
+  padding: 6px 12px;
+  font-size: 13px;
+  border-radius: 16px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.suggestion-buttons button:hover {
+  background-color: #f1f5f9;
+}

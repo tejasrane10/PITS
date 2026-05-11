@@ -1,0 +1,21 @@
+.chat-messages {
+  flex: 1;
+  padding: 16px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  overflow-y: auto;
+  background-color: #f8fafc;
+}
+
+/* Optional: nicer scrollbar (desktop only) */
+.chat-messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}

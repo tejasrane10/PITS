@@ -1,0 +1,73 @@
+. Project Overview
+
+I developed a Public Issue Tracking System (PITS), 
+which is a web-based application designed to allow citizens to report public infrastructure issues 
+such as electricity failures, water leakage, and public safety concerns. 
+The system provides a centralized platform where users can submit complaints and administrators can manage and resolve them.
+
+Technically, the application follows a client-server architecture, 
+where the frontend is developed using React.js and the backend is implemented using Django REST Framework.
+
+Presentation Layer
+React.js Frontend (UI, Forms, Maps)
+
+Application Layer
+Django REST APIs (Business Logic)
+
+Data Layer
+Database (User Data, Issue Records, Location Data)
+
+
+Frontend Implementation (React)
+
+On the frontend side, I used React.js to build a responsive user interface.
+
+Key frontend components include:
+Issue Submission Form
+Admin Dashboard
+User Dashboard
+Map Location Component
+The frontend interacts with backend APIs using fetch or Axios to perform CRUD operations.
+
+
+5. Role-Based Access Control
+
+The system implements role-based authorization.
+
+There are two roles:
+
+User
+
+Users can:
+Submit issues
+Upload images
+Send location data
+Track complaint status
+
+Admin
+
+Admins can:
+View all issues
+Update issue status
+Manage complaint resolution
+Role verification is handled in the backend using authentication middleware and permission classes.
+
+
+The backend is developed using Django and Django REST Framework.
+
+Main backend components:
+Models
+
+Define database schema for:
+
+Users
+Issues
+Issue categories
+Location coordinates
+Status tracking
+
+I would connect the React frontend with Django using Django REST Framework APIs. 
+React acts as the client and sends HTTP requests using fetch or Axios.
+Django handles the request, performs business logic, interacts with the database using ORM, and returns JSON responses.
+To allow communication between different ports, I would configure CORS. For secure routes, 
+I would use JWT authentication and send the token from React in the Authorization header.

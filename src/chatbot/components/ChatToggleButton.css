@@ -1,0 +1,38 @@
+.chat-toggle-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+
+  border: none;
+  cursor: pointer;
+
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 24px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 10000;
+}
+
+.chat-toggle-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.chat-toggle-btn:active {
+  transform: scale(0.95);
+}
+
+/* Optional visual cue when chat is open */
+.chat-toggle-btn.open {
+  background-color: #1e40af;
+}

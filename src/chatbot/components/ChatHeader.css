@@ -1,0 +1,60 @@
+.chat-header {
+  height: 64px;
+  padding: 8px 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+/* Left section */
+.chat-header-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+/* Title row */
+.chat-header-title {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* Status + language row */
+.chat-header-bottom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-header-status {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.9;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #22c55e;
+  border-radius: 50%;
+}
+
+/* Close button */
+.chat-header-close {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.chat-header-close:hover {
+  opacity: 0.8;
+}
